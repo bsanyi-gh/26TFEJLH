@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="26TFEJLH" info="Bevallás a turizmusfejlesztési hozzájárulásról" mainDocumentId="26TFEJLH" major="3" minor="0" mukodesiMod="NORMAL" name="26TFEJLH" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás turizmusfejlesztési hozzájárulásról" webName="26TFEJLH" webOnell="false">
+    <Form id="26TFEJLH" name="26TFEJLH" webDefaultLength="4" webInfo="Bevallás turizmusfejlesztési hozzájárulásról" webName="26TFEJLH">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <BalanceData adonem="310" fid="0A0001A003A" msg="befizetendő"/>
+        <BalanceData adonem="310" fid="0A0001A004A" msg="visszaigényelhető"/>
+        <BalanceData adonem="215" fid="0A0001A005A" msg="befizetendő"/>
+        <BalanceData adonem="215" fid="0A0001A006A" msg="visszaigényelhető"/>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Adózó adatai" wId="FG1">
+            <FGFunction name="fgNew"/>
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_G1_V1">
+                    <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG1_G1_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                </Layout>
+                <Layout type="INLINE" wId="FG1_G1_I2">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I2_IG1">
+                        <Field id="0A0001C002A" label="Adózó adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazonosító" webLength="4" wId="FG1_G1_I2_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I2_IG2">
+                        <Field id="0A0001C004A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelőd_adószám" webLength="4" wId="FG1_G1_I2_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="10" longLabel="false" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001C005A" label="Adózó neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_név" webLength="10" wId="FG1_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120007.html" fgroupType="NORMAL" id="120007" name="Bevallási időszak" wId="FG2">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001D001A" label="Bevallási időszak kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevtol" webLength="4" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001D002A" label="Bevallási időszak vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevig" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120009" name="Jellemzők" wId="FG3">
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Fid>0A0001D008A</Fid>
+            <Fid>0A0001D006A</Fid>
+            <Fid>0A0001D009A</Fid>
+            <Fid>0A0001D007A</Fid>
+            <Fid>0A0001D010A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="0A0001D004A" label="Bevallás jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_jelleg" webLength="4" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_23230.html" irids="5" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001D003A" label="A bevallás az előtársasági időszakot is magában foglalja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="előtársas" webLength="4" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G2">
+                <Layout type="INLINE" wId="FG3_G2_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G2_I1_IG1">
+                        <Field id="0A0001D005A" label="Bevallás típusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_típus" webLength="4" wId="FG3_G2_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_12104.html" irids="5" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G2_I1_IG2">
+                        <Field id="0A0001D008A" label="Küszöbérték túllépés éves adózó esetén" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="küszöb" webLength="4" wId="FG3_G2_I1_IG2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G3">
+                <Layout type="INLINE" wId="FG3_G3_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G3_I1_IG1">
+                        <Field id="0A0001D006A" label="Bevallás fajtája" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_fajta" webLength="4" wId="FG3_G3_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_11820.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G3_I1_IG2">
+                        <Field id="0A0001D009A" label="Adóhatósági engedéllyel évközi gyakoriság váltás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="gyakori" webLength="4" wId="FG3_G3_I1_IG2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G4">
+                <Layout type="INLINE" wId="FG3_G4_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G4_I1_IG1">
+                        <Field id="0A0001D007A" label="Bevallás gyakorisága" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_gyakoriság" webLength="4" wId="FG3_G4_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_23339.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G4_I1_IG2">
+                        <Field id="0A0001D010A" label="Közösségi adószám évközi megállapítása miatt törtidőszaki bevallás éves adózó esetén" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="közösségi" webLength="4" wId="FG3_G4_I1_IG2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120011" name="Turizmusfejlesztési hozzájárulás" wId="FG4">
+            <Fid>0A0001E0001AA</Fid>
+            <Fid>0A0001F50001A</Fid>
+            <Fid>0A0001E0002AA</Fid>
+            <Fid>0A0001E0003AA</Fid>
+            <Fid>0A0001E0004AA</Fid>
+            <Fid>0A0001E0004BA</Fid>
+            <Layout label="1. Étkezőhelyi vendéglátásban az étel- és a helyben készített, nem alkoholtartalmú italforgalom" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="GROUP" wId="FG4_ST1_G1">
+                    <Layout type="INLINE" wId="FG4_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG1">
+                            <Field id="0A0001E0001AA" label="Hozzájárulás alapja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A1" webLength="4" wId="FG4_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="5. Étterem, cukrászda vendéglátással kapcsolatos szolgáltatásai" type="SUBTITLE" wId="FG4_ST2">
+                <Layout type="GROUP" wId="FG4_ST2_G1">
+                    <Layout type="INLINE" wId="FG4_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG1">
+                            <Field id="0A0001F50001A" label="Hozzájárulás alapja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A5" webLength="4" wId="FG4_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2. Kereskedelmi szálláshely-szolgáltatás" type="SUBTITLE" wId="FG4_ST3">
+                <Layout type="GROUP" wId="FG4_ST3_G1">
+                    <Layout type="INLINE" wId="FG4_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG1">
+                            <Field id="0A0001E0002AA" label="Hozzájárulás alapja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A2" webLength="4" wId="FG4_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="3. „Hop on hop off” jellegű menetrend szerinti buszos városnéző turisztikai szolgáltatás" type="SUBTITLE" wId="FG4_ST4">
+                <Layout type="GROUP" wId="FG4_ST4_G1">
+                    <Layout type="INLINE" wId="FG4_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG1">
+                            <Field id="0A0001E0003AA" label="Hozzájárulás alapja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A3" webLength="4" wId="FG4_ST4_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="4. Turizmusfejlesztési hozzájárulás összesen (Adónem kód 310)" type="SUBTITLE" wId="FG4_ST5">
+                <Layout type="GROUP" wId="FG4_ST5_G1">
+                    <Layout type="INLINE" wId="FG4_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST5_G1_I1_IG1">
+                            <Field id="0A0001E0004AA" label="Hozzájárulás alapja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A4" webLength="4" wId="FG4_ST5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST5_G1_I1_IG2">
+                            <Field id="0A0001E0004BA" label="Hozzájárulás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]B4" webLength="4" wId="FG4_ST5_G1_I1_IG2_F1" calculated="true" default="false" help="D_43500.html" irids="3" mask="!ezer" maxLength="20" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120024" name="Előzmény" wId="FG5">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001F001A</Fid>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout type="INLINE" wId="FG5_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_G1_I1_IG1">
+                        <Field id="0A0001C003A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkód" webLength="4" wId="FG5_G1_I1_IG1_F1" calculated="false" default="false" help="D_31940.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_G1_I1_IG2">
+                        <Field id="0A0001F001A" label="Ismételt önellenőrzés jelölése (x)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="ism_önell" webLength="4" wId="FG5_G1_I1_IG2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120013" name="Önellenőrzési melléklet" wId="FG6">
+            <Fid>0A0001F0011AA</Fid>
+            <Fid>0A0001F0012BA</Fid>
+            <Layout label="11. Turizmusfejlesztési hozzájárulás (Adónem kód 310)" type="SUBTITLE" wId="FG6_ST1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG6_ST1_V1">
+                    <Field id="0A0001F0011AA" label="Adókötelezettség változása (+/-)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]A11" webLength="4" wId="FG6_ST1_V1_F1" calculated="false" default="false" help="D_43490.html" irids="10" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="12. Önellenőrzési pótlék összege (Adónem kód 215)" type="SUBTITLE" wId="FG6_ST2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG6_ST2_V1">
+                    <Field id="0A0001F0012BA" label="Önellenőrzési pótlék összege (+/-)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[26TFEJLH]B12" webLength="4" wId="FG6_ST2_V1_F1" calculated="false" default="false" irids="10" mask="!ezer" maxLength="20" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120026.html" fgroupType="NORMAL" id="120026" name="Ügyintéző adatai" wId="FG7">
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Layout type="GROUP" wId="FG7_G1">
+                <Layout type="INLINE" wId="FG7_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG1">
+                        <Field id="0A0001C006A" label="Ügyintéző neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_név" webLength="4" wId="FG7_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG2">
+                        <Field id="0A0001C007A" label="Ügyintéző telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_tel" webLength="4" wId="FG7_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="WEBHEADER" id="120057" name="fejléc" wId="FG8">
+            <Fid>0A0001C001A</Fid>
+            <Layout type="GROUP" wId="FG8_G1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG8_G1_V1">
+                    <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG8_G1_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="EGYENLEG" id="120055" name="egyenleg" wId="FG9">
+            <Fid>0A0001A003A</Fid>
+            <Fid>0A0001A005A</Fid>
+            <Fid>0A0001A004A</Fid>
+            <Fid>0A0001A006A</Fid>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120006" leaf="true" name="Bevallás jellemzői" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120007</FieldGroupId>
+                    <FieldGroupId>120009</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120010" leaf="true" name="Turizmusfejlesztési hozzájárulás meghatározása" parentId="ROOT_MENUITEM" pos="3" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120012" leaf="true" name="Önellenőrzés" parentId="ROOT_MENUITEM" pos="4" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120024</FieldGroupId>
+                    <FieldGroupId>120013</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120025" leaf="true" name="Ügyintéző" parentId="ROOT_MENUITEM" pos="5" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120026</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120006"/>
+                <TileMenuItem id="120010"/>
+                <TileMenuItem id="120012"/>
+                <TileMenuItem id="120025"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="error">
+            <CalcId>57</CalcId>
+            <Msg>[Nyomtatvány] Kikapcsolt állapotban van a Számított mezők kezelése funkció! A program helyes működéséhez kérjük, hogy kapcsolja be a "Szervíz" &gt; "Beállítások" menüpontban a "Működés" fülön "a program kezelje a számított mezőket" funkciót és válassza ki a "Számított mezők újraszámítása" (Ctrl-S) menüpontot az "Adatok" menüből. (Hibakód=&lt;1053405/M050&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>89</CalcId>
+            <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1053488/n018&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>90</CalcId>
+            <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés), I (ismételt önellenőrzés), vagy üres lehet. (Hibakód=&lt;1053394/o001&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>91</CalcId>
+            <Msg>[Nyomtatvány] Amennyiben a bevallás jellege mező értéke O (önellenőrzés) vagy I (ismételt önellenőrzés), akkor az önellenőrzési melléklet kitöltése kötelező. (Hibakód=&lt;1053491/o007&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>92</CalcId>
+            <Msg>A bevallás jellege mező értéke O (önellenőrzés), akkor az önellenőrzési mezőcsoport kitöltése kötelező. (Hibakód=&lt;o008&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>93</CalcId>
+            <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1053308/o009&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>94</CalcId>
+            <Msg>Ha az önellenőrzési mezőcsoportban az ismételt önellenőrzés mező kitöltött, akkor a bevallás jellege mező értéke O (önellenőrzés). (Hibakód=&lt;o010&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>102</CalcId>
+            <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1053320/z019&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>103</CalcId>
+            <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1053500/z020&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>104</CalcId>
+            <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1053375/z021&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>105</CalcId>
+            <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1053321/z022&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>171</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] Ha a bevallási időszak vége 2026. január 31. vagy azt megelőző dátum, akkor az 5. sor (étterem, cukrászda vendéglátással kapcsolatos szolgáltatásai) nem tölthető ki 0-nál nagyobb összeggel. (Hibakód=&lt;M152&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="warning">
+            <CalcId>167</CalcId>
+            <Msg>Kérjük, ellenőrizze, hogy a bevallás adatai ezer forintban kerültek-e kitöltésre. (Hibakód=&lt;M149&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>1</CalcId>
+            <Msg>[Főlap] [Adózó adatai] Az "Adózó adószáma" vagy az "Adózó adóazonosító jele" mezők közül legalább egyet kötelező kitölteni! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>3</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1053411/a003&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>63</CalcId>
+            <Msg>[Főlap] [Adózó adatai] Ha az "Adózó adószámának" első kódkockájában 4,5,6,7,9-es szerepel, akkor az "Adózó adóazonosító jelének" is kitöltöttnek kell lennie. (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>79</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1053335/b002&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>80</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1053478/b006&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>62</CalcId>
+            <Msg>[Főlap] [Adózó adatai] Amennyiben Ön rendelkezik adószámmal, kérjük azt tüntesse fel az "Adózó adószáma" mezőben.  (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>4</CalcId>
+            <Msg>[Főlap] [Előzmény] Hibás az adóhatóság által hibásnak minősített bevallás vonalkódja. (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="warning">
+            <CalcId>5</CalcId>
+            <Msg>[Főlap] [Előzmény] Figyelem! Csak akkor tölthető ki az adóhatóság által hibásnak minősített bevallás vonalkódja, ha az előzőleg elektronikus úton, azonos időszakra benyújtott bevallása hibás, melyről Ön az adóhatóságtól kiértesítő levelet kapott, és azt a hibát kívánja javítani jelen bevallással. A kiértesítő levél "Bevallás vonalkód" rovatából a bizonylattípus után megadott 10 jegyű számsort (a javítandó bevallás vonalkódját) itt kell feltüntetni.  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>61</CalcId>
+            <Msg>[Főlap] [Adózó adatai] Az "Adózó adószáma" és a "Jogelőd adószáma" nem egyezhet meg! (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>78</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1053458/q002&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>6</CalcId>
+            <Msg>[Főlap] [Adózó adatai] Az adózó neve kötelezően kitöltendő! (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="warning">
+            <CalcId>48</CalcId>
+            <CalcId>50</CalcId>
+            <Msg>[Főlap] [Ügyintéző adatai] Kérjük, hogy az esetleges későbbi egyeztetések érdekében az ügyintéző neve és telefonszáma adatokat szíveskedjen kitölteni. (Hibakód=&lt;M088&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="warning">
+            <CalcId>49</CalcId>
+            <Msg>[Főlap] [Ügyintéző adatai] Ha az ügyintéző neve ki van töltve, akkor a telefonszámát is kérjük kitölteni! Ha a telefonszám kitöltött az ügyintéző nevét is kérjük kitölteni. (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>65</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] A bevallási időszak kezdő és záró dátuma csak 2026. évi lehet. (Hibakód=&lt;M019&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>66</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] A bevallási időszak nem lehet egy évnél hosszabb! (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] A "Bevallási időszak" mindkét dátumát (naptól, napig) ki kell tölteni! (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>70</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] A bevallási időszak záró dátuma nem lehet korábbi, mint a kezdő dátum. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>123</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] Havi bevallás időszaka egy hónapon belülre eshet. (Hibakód=&lt;M126&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>124</CalcId>
+            <Msg>[Főlap] [Bevallási időszak] Negyedéves bevallás időszaka egy negyedéven belülre eshet. (Hibakód=&lt;M127&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>155</CalcId>
+            <Msg>[Főlap] [Jellemzők] Ha a küszöbérték-túllépés vagy a közösségi adószám megállapítás rovat X-szel jelölve van és a bevallás gyakorisága éves, akkor a bevallás záró dátuma csak az I-IV. negyedévek utolsó napjára eshet. (Hibakód=&lt;M134&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="warning">
+            <CalcId>120</CalcId>
+            <Msg>[Főlap] [Jellemzők] Ha a bevallás gyakorisága N (negyedéves), akkor a bevallási időszak záró dátuma csak március 31. vagy június 30. vagy szeptember 30. vagy december 31. lehet. Törtidőszak csak akkor megengedett, ha a Bevallás típusa kódkocka kitöltött, vagy ha az ÁFA bevallási gyakoriság vagy az ÁFA-kód évközben változik. (Hibakód=&lt;M106&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="warning">
+            <CalcId>121</CalcId>
+            <Msg>[Főlap] [Jellemzők] Ha a bevallás gyakorisága H (havi), akkor a bevallási időszak záró dátuma csak az adott hónap utolsó napja lehet. Törtidőszak csak akkor megengedett, ha a Bevallás típusa kódkocka kitöltött, vagy az ÁFA-kód évközben változott. (Hibakód=&lt;M107&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="warning">
+            <CalcId>122</CalcId>
+            <Msg>[Főlap] [Jellemzők] Ha a bevallás gyakorisága E (éves), akkor a bevallási időszak záró dátuma csak december 31. lehet. Törtidőszak csak akkor megengedett, ha a Bevallás típusa kódkocka kitöltött, vagy ha évközben változik az ÁFA bevallás gyakorisága, vagy az ÁFA-kód. (Hibakód=&lt;M125&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>140</CalcId>
+            <Msg>[Főlap] [Jellemzők] A "bevallás az előtársasági időszakot magában foglalja" kódkocka nem tölthető ki, amennyiben az adózó adószámának kezdete 4,5,6,7,9 értékű. (Hibakód=&lt;M140&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>64</CalcId>
+            <Msg>[Főlap] [Jellemzők] A "Bevallás jellege" üres, H vagy O lehet (Hibakód=&lt;M018&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>87</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>86</CalcId>
+            <Msg>[Főlap] [Jellemzők] Amennyiben a "Bevallás jellegénél" jelölte az önellenőrzést ("O"), az önellenőrzési melléklet mezőcsoportnak is kitöltöttnek kell lennie. Ez a feltétel fordítva is fennáll, azaz amennyiben az önellenőrzési melléklet mezőcsoport kitöltött, a Bevallás jellegénél jelölni kell az önellenőrzést. (Hibakód=&lt;M115&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>88</CalcId>
+            <Msg>[Főlap] [Jellemzők] Amennyiben a "Bevallás jellegénél" jelölte az adózói javítást ("H" - helyesbítést), az önellenőrzési melléklet mezőcsoport nem lehet kitöltve. (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>110</CalcId>
+            <CalcId>111</CalcId>
+            <Msg>Ha csak az adózóazonosító jel van kitöltve, akkor a bevallás típusa és fajtája kódkocka nem tölthető ki.  (Hibakód=&lt;1053399/x043&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>112</CalcId>
+            <CalcId>113</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a bevallás típusa mező értéke csak M, A, F, H, V, B, D, Z vagy üres lehet, a bevallás fajtája mező értéke 1, 2, 3, 4 vagy üres lehet. (Hibakód=&lt;x026&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>114</CalcId>
+            <CalcId>115</CalcId>
+            <Msg>Egyéni vállalkozó adózónál a bevallás típusa mező értéke csak A (átalakulás), E (egyéni vállalkozói megszűnés), H (feltételek hiánya az adóalanyiság alatt), S (egyéni vállalkozói, ügyvédi, szabadalmi ügyvivői, közjegyzői tevékenység szüneteltetése), vagy üres lehet és a bevallás fajtája mező nem lehet kitöltött. (Hibakód=&lt;1053397/x025&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>116</CalcId>
+            <Msg>Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1053347/x040&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>117</CalcId>
+            <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>118</CalcId>
+            <Msg>Ha a bevallás típusa nem F (felszámolás), nem V (végelszámolás), nem D (kényszertörlési eljárás) vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;x014&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="error">
+            <CalcId>119</CalcId>
+            <Msg>Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1053313/x044&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>108</CalcId>
+            <Msg>[Főlap] [Jellemzők] A Bevallás gyakorisága kódkocka kitöltése kötelező! (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="error">
+            <CalcId>68</CalcId>
+            <Msg>[Főlap] [Jellemzők] A bevallás gyakorisága havi, negyedéves, éves lehet. (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="warning">
+            <CalcId>75</CalcId>
+            <CalcId>76</CalcId>
+            <CalcId>77</CalcId>
+            <Msg>[Főlap] [Turizmusfejlesztési hozzájárulás] Ha a turizmusfejlesztési hozzájárulásra vonatkozó sorok kitöltöttek, akkor a Bevallási időszaknak az adózó áfa gyakorisága szerinti (havi, negyedéves, éves, vagy ha nem áfa alany, akkor éves) bevallási időszakot kell feltüntetnie. (Hibakód=&lt;M017&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>128</CalcId>
+            <Msg>[Főlap] [Jellemzők] A küszöbérték túllépés kódkocka csak éves bevallási gyakoriság esetén tölthető ki.  (Hibakód=&lt;M129&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>130</CalcId>
+            <Msg>[Főlap] [Jellemzők] Az adóhatósági engedéllyel évközi gyakoriság váltás kódkocka abban az esetben tölthető ki, ha a bevallási gyakoriság negyedéves vagy éves. (Hibakód=&lt;M131&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>132</CalcId>
+            <Msg>[Főlap] [Jellemzők] Adóhatósági engedéllyel évközi gyakoriság váltás kódkocka jelölt és a bevallás gyakorisága éves, akkor a bevallási időszak záró dátuma csak az I-III. negyedévek utolsó napjára eshet. (Hibakód=&lt;M133&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="error">
+            <CalcId>129</CalcId>
+            <Msg>[Főlap] [Jellemzők] A közösségi adószám megállapítás miatt benyújtott törtidőszaki bevallást jelző kódkocka csak éves bevallási gyakoriság esetében tölthető ki. (Hibakód=&lt;M130&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="warning">
+            <CalcId>131</CalcId>
+            <Msg>[Főlap] [Jellemzők] Figyelem! Ha az éves bevallásra kötelezett adózó a tárgyév utolsó negyedévében éri el a negyedéves vagy havi gyakoriságra vonatkozó küszöbértéket vagy a tárgyév utolsó negyedévében válik negyedéves bevallásra kötelezetté közösségi adószám megállapítása miatt, és így a teljes időszakról (2026.01.01.-2026.12.31.) kell elszámolnia, akkor az éves bevallását a tárgyévet követő év január 20-ig kell az éves típus megjelölésével benyújtania, a Jellemzők mezőcsoportban a küszöbérték elérésére vagy a közösségi adószám megállapítására vonatkozó kódkocka megjelölésével. (Hibakód=&lt;M132&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>69</CalcId>
+            <CalcId>138</CalcId>
+            <CalcId>165</CalcId>
+            <CalcId>170</CalcId>
+            <Msg>[Főlap] [Turizmusfejlesztési hozzájárulás] Az 1., 5., 2. és 3. sor a) oszlopában az étkezőhelyi vendéglátásban az étel- és a helyben készített, nem alkoholtartalmú italforgalom, az étterem, cukrászda vendéglátással kapcsolatos szolgáltatásai, a kereskedelmi szálláshely-szolgáltatás és a hop on hop off jellegű menetrend szerinti buszos városnéző turisztikai szolgáltatás összegét kérjük feltüntetni. Mind a négy sor kitöltése kötelező, legalább nullával, kivéve ha az időszak vége 2026. február 1-jét megelőző, akkor az 5. sort nem kötelező kitölteni. (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="warning">
+            <CalcId>125</CalcId>
+            <CalcId>135</CalcId>
+            <CalcId>166</CalcId>
+            <CalcId>126</CalcId>
+            <CalcId>169</CalcId>
+            <Msg>Kérjük, ellenőrizze, hogy a bevallás adatai ezer forintban kerültek-e kitöltésre. (Hibakód=&lt;M128&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="error">
+            <CalcId>107</CalcId>
+            <Msg>[Főlap] [Jellemzők] Amennyiben a "Bevallás jellege" önellenőrzés ("O"), az önellenőrzési melléklet mezőcsoport 11. sorának kitöltöttnek kell lennie (nullával vagy más számmal). Kivételt képez, ha jelölt az "Ismételt önellenőrzés" mező és egyben az önellenőrzési melléklet mezőcsoportban kizárólag a 12. sora tartalmaz adatot. (Hibakód=&lt;M096&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="error">
+            <CalcId>82</CalcId>
+            <Msg>[Főlap] [Önellenőrzés] Amennyiben az önellenőrzési melléklet mezőcsoportban csak a 12. sor kitöltött és a 11. sor üres, a bevallást csak ismételt önellenőrzésként lehet benyújtani, ezért a "Bevallás jellege" önellenőrzés ("O"), jelölni kell az "Ismételt önellenőrzés" mezőt, valamint a 12. sorban nullától eltérő (+/-) adatnak kell szerepelnie. (Hibakód=&lt;M097&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>83</CalcId>
+            <Msg>[Főlap] [Önellenőrzés] Amennyiben az önellenőrzési melléklet mezőcsoportban a 12. sorban negatív adat szerepel, az előzmény mezőcsoportban jelölnie kell az ismételt önellenőrzést és a 11. sorban nem szerepelhet adat. (Hibakód=&lt;M098&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="error">
+            <CalcId>109</CalcId>
+            <Msg>[Főlap] [Önellenőrzés] Ha az önellenőrzési melléklet mezőcsoportban a 11. sorban pozitív adat szerepel, akkor a 12. sornak legalább egy nullát kell tartalmaznia. (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="error">
+            <CalcId>139</CalcId>
+            <Msg>[Főlap] [Önellenőrzés] Ha az Önellenőrzési melléklet 11. sorában negatív adat szerepel, akkor a 12. sor nem lehet kitöltött. (Hibakód=&lt;M139&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="warning">
+            <CalcId>168</CalcId>
+            <Msg>Kérjük, ellenőrizze, hogy a bevallás adatai ezer forintban kerültek-e kitöltésre. (Hibakód=&lt;M150&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="error">
+            <CalcId>136</CalcId>
+            <Msg>[Főlap] [Turizmusfejlesztési hozzájárulás] A turizmusfejlesztési hozzájárulás alapja az étkezőhelyi vendéglátásban az étel- és a helyben készített, nem alkoholtartalmú italforgalom, az étterem, cukrászda vendéglátással kapcsolatos szolgáltatásai, a kereskedelmi szálláshely-szolgáltatás és a hop on hop off jellegű menetrend szerinti buszos városnéző turisztikai szolgáltatás alapjának összege. (Hibakód=&lt;M028&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="error">
+            <CalcId>137</CalcId>
+            <Msg>[Számított mező] A turizmusfejlesztési hozzájárulás mezőcsoportban az 1., 2. és 3. sor a) oszlopában feltüntetett összeg 4%-át, az 5. sor a) oszlopában feltüntetett összeg 2%-át összesítve kell feltüntetni az 4. sor hozzájárulás mezőjében. (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>145</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1053418/w010&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="error">
+            <CalcId>147</CalcId>
+            <Msg>Kérjük, futtassa a számított mezők újraszámítását. (Hibakód=&lt;W003&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="error">
+            <CalcId>143</CalcId>
+            <Msg>Kérjük, futtassa a számított mezők újraszámítását. (Hibakód=&lt;W001&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>144</CalcId>
+            <Msg>Kérjük, futtassa a számított mezők újraszámítását. (Hibakód=&lt;W002&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="error">
+            <CalcId>148</CalcId>
+            <Msg>Kérjük, futtassa a számított mezők újraszámítását. (Hibakód=&lt;W004&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="warning">
+            <CalcId>100005</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100009</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120007</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <SearchFieldGroupId>120024</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120026</SearchFieldGroupId>
+        <ValuesList id="-423394766" index="1">
+            <List>1=megelőző időszakra vonatkozó bevallás</List>
+            <List>2=eljárás alatti időszakra vonatkozó bevallás</List>
+            <List>3=az eljárást lezáró bevallás</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+        <ValuesList id="-1422393809" index="2">
+            <List>F=Felszámolás</List>
+            <List>V=Végelszámolás</List>
+            <List>E=Egyéni vállalkozói megszűnés</List>
+            <List>A=Átalakulás, egyesülés, szétválás</List>
+            <List>M=Egyéb jogutód nélküli megszűnés</List>
+            <List>B=EU más tagállamában illetőséggel bíró gazdasági társaságba történő beolvadás</List>
+            <List>D=Kényszertörlési eljárás</List>
+            <Value>F</Value>
+            <Value>V</Value>
+            <Value>E</Value>
+            <Value>A</Value>
+            <Value>M</Value>
+            <Value>B</Value>
+            <Value>D</Value>
+        </ValuesList>
+        <ValuesList id="-1411871995" index="3">
+            <List>H=adózói javítás (helyesbítés)</List>
+            <List>O=önellenőrzés</List>
+            <Value>H</Value>
+            <Value>O</Value>
+        </ValuesList>
+        <ValuesList id="-1661227483" index="4">
+            <List>H=havi</List>
+            <List>N=negyedéves</List>
+            <List>E=éves</List>
+            <Value>H</Value>
+            <Value>N</Value>
+            <Value>E</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
